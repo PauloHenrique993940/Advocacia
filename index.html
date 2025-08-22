@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adivocacia Civil</title>
+  <meta name="description" content="Escritório de advocacia especializado em Direito Trabalhista, Cível, Empresarial e Previdenciário. Atendimento online e presencial. Agende sua consulta." />
+  <meta name="author" content="" Adivocacia Civil" />
+  <meta name="theme-color" content="#0b132b" />
+  <link rel="stylesheet" href="./src/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- Estrutura de dados (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Nome do Escritório de Advocacia",
+    "image": "",
+    "url": "https://www.seu-dominio.com.br",
+    "telephone": "+55 71 99999-0000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Exemplo, 123",
+      "addressLocality": "Salvador",
+      "addressRegion": "BA",
+      "postalCode": "40000-000",
+      "addressCountry": "BR"
+    },
+    "areaServed": "Brasil",
+    "priceRange": "$$$",
+    "availableService": ["Direito Trabalhista", "Direito Civil", "Direito Empresarial", "Direito Previdenciário"]
+  }
+  </script>
+
+</head>
+<body>
+  <!-- Navegação -->
+  <nav class="nav" aria-label="Principal">
+    <div class="nav-inner">
+      <div class="brand">
+        <img class="imagLogo" src="./src/imges/logo.png" alt="Logo do site Adivocacia Civil">
+        <div class="logo" aria-hidden="true">
+          
+        </div>
+        <h1>Adivocacia Civil</h1>
+      </div>
+      <div class="menu" role="menubar">
+        <a href="#inicio" role="menuitem">Início</a>
+        <a href="#sobre" role="menuitem">Sobre</a>
+        <a href="#areas" role="menuitem">Áreas</a>
+        <a href="#equipe" role="menuitem">Equipe</a>
+        <a href="#blog" role="menuitem">Artigos</a>
+        <a href="#contato" role="menuitem">Contato</a>
+        <button class="cta" id="btnAgendar" aria-haspopup="dialog">Agendar Consulta</button>
+      </div>
+      <button class="hamb" id="openMenu" aria-label="Abrir menu" aria-controls="mobile" aria-expanded="false">☰</button>
+    </div>
+  </nav>
+
+  <!-- Menu Mobile -->
+  <div class="mobile" id="mobile" aria-hidden="true">
+    <div class="mobile-panel" role="dialog" aria-modal="true" aria-labelledby="mobTitle">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px">
+        <strong id="mobTitle">Menu</strong>
+        <button class="cta" id="closeMenu" style="padding:6px 12px">Fechar</button>
+      </div>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#blog">Artigos</a>
+      <a href="#contato">Contato</a>
+      <a href="#faq">Perguntas Frequentes</a>
+      <a href="#lgpd">Privacidade</a>
+      <button class="cta" id="btnAgendar2" style="margin-top:12px">Agendar Consulta</button>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header id="inicio" class="hero" role="banner">
+    <div class="hero-inner">
+      <div>
+        <div class="kicker">Compromisso • Ética • Excelência</div>
+        <h2>Defendemos seus direitos com estratégia, transparência e resultado.</h2>
+        <p>Atuação consultiva e contenciosa em <strong>Direito Trabalhista, Cível, Empresarial e Previdenciário</strong>. Atendimento ágil por WhatsApp e possibilidade de reuniões online. 
+        </p>
+        <div class="badges">
+          <span class="badge">OAB/UF 00.000</span>
+          <span class="badge">Atendimento em todo o Brasil</span>
+          <span class="badge">Consultas online</span>
+        </div>
+        <div style="margin-top:16px; display:flex; gap:10px">
+          <a class="btn" href="#contato" aria-label="Ir para contato">Fale Conosco</a>
+          <button class="btn secondary" id="scrollAreas">Ver Áreas</button>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Destaques do escritório">
+        <h3 style="margin:0 0 8px">Por que nos escolher?</h3>
+        <ul class="muted" style="margin:0 0 12px 18px">
+          <li>Experiência prática com foco em soluções.</li>
+          <li>Comunicação clara e acompanhamento do caso.</li>
+          <li>Estratégias personalizadas para cada cliente.</li>
+        </ul>
+        <div class="badges">
+          <span class="chip">LGPD e Compliance</span>
+          <span class="chip">Contratos & Due Diligence</span>
+          <span class="chip">Audiências e Recursos</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sobre -->
+  <section id="sobre">
+    <div class="container">
+      <h3 class="section-title">Sobre o Escritório</h3>
+      <p class="muted">Fundado com a missão de oferecer assessoria jurídica de alto padrão, unimos técnica, proximidade e inovação para entregar o melhor resultado possível. Atuamos de forma ética e estratégica, respeitando o Código de Ética da OAB e a privacidade dos clientes.</p>
+    </div>
+  </section>
+
+  <!-- Áreas de Atuação -->
+  <section id="areas">
+    <div class="container">
+      <h3 class="section-title">Áreas de Atuação</h3>
+      <div class="grid" role="list">
+        <article class="card" role="listitem">
+          <h3>Direito Trabalhista</h3>
+          <p>Reclamações trabalhistas, verbas rescisórias, assédio, horas extras e acordos.</p>
+          <span class="chip">Empregados & Empresas</span>
+        </article>
+        <article class="card" role="listitem">
+          <h3>Direito Civil</h3>
+          <p>Contratos, responsabilidade civil, cobranças, consumidor, locações e família.</p>
+          <span class="chip">Consultivo & Contencioso</span>
+        </article>
+        <article class="card" role="listitem">
+          <h3>Direito Empresarial</h3>
+          <p>Constituição societária, compliance, due diligence, recuperação de crédito.</p>
+          <span class="chip">Startups & PMEs</span>
+        </article>
+        <article class="card" role="listitem">
+          <h3>Direito Previdenciário</h3>
+          <p>Aposentadorias, benefícios por incapacidade, revisão e planejamento previdenciário.</p>
+          <span class="chip">INSS & Judicial</span>
+        </article>
+        <article class="card" role="listitem">
+          <h3>LGPD & Privacidade</h3>
+          <p>Adequação à LGPD, políticas, contratos e resposta a incidentes.</p>
+          <span class="chip">Proteção de Dados</span>
+        </article>
+        <article class="card" role="listitem">
+          <h3>Contratos</h3>
+          <p>Elaboração, revisão e negociação de contratos sob medida.</p>
+          <span class="chip">B2B & B2C</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipe -->
+  <section id="equipe">
+    <div class="container">
+      <h3 class="section-title">Nossa Equipe</h3>
+      <div class="team" role="list">
+        <article class="profile" role="listitem">
+          <div class="avatar" aria-hidden="true">
+            <img src="./src/imges/perfil2.png" alt="Alice Santos">
+          </div>
+          <h4>Dra. Alice Santos</h4>
+          <small>OAB/BA 00.000 • Civil & Contratos</small>
+          <p class="muted">Mestre em Direito Privado, 10+ anos de atuação.</p>
+          <div class="badges"><span class="chip">LinkedIn</span><span class="chip">Publicações</span></div>
+        </article>
+        <article class="profile" role="listitem">
+          <div class="avatar" aria-hidden="true">
+            <img src="./src/imges/perfil1.png" alt="João Ribeiro">
+          </div>
+          <h4>Dr. João Ribeiro</h4>
+          <small>OAB/BA 00.111 • Trabalhista</small>
+          <p class="muted">Especialista em negociações e acordos coletivos.</p>
+          <div class="badges"><span class="chip">LinkedIn</span></div>
+        </article>
+        <article class="profile" role="listitem">
+          <div class="avatar" aria-hidden="true">
+            <img src="./src/imges/perfil3.png" alt="Maria Sousa">
+          </div>
+          <h4>Dra. Marina Souza</h4>
+          <small>OAB/BA 00.222 • Empresarial</small>
+          <p class="muted">Experiência em M&A e due diligence.</p>
+          <div class="badges"><span class="chip">LinkedIn</span></div>
+        </article>
+        <article class="profile" role="listitem">
+          <div class="avatar" aria-hidden="true">
+            <img src="./src/imges/perfil4.png" alt="Lucas Gomes">
+          </div>
+          <h4>Dr. Lucas Gomes</h4>
+          <small>OAB/BA 00.333 • Previdenciário</small>
+          <p class="muted">Planejamento e revisões complexas de benefícios.</p>
+          <div class="badges"><span class="chip">LinkedIn</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Artigos / Blog -->
+  <section id="blog">
+    <div class="container">
+      <h3 class="section-title">Artigos Recentes</h3>
+      <div class="posts" role="list">
+        <article class="post" role="listitem">
+          
+          <div class="thumb" aria-hidden="true">
+            <img class="thumb-img" src="./src/imges/artigos/acordo-trabalhista-capa.jpg" alt="acodo trabalhista">
+            
+          </div>
+          <div class="body">
+            
+            <h4>Como funciona um acordo trabalhista?</h4>
+            <time datetime="2025-08-15">15 ago 2025</time>
+            <p class="muted">Entenda etapas, prazos e o que considerar ao firmar um acordo.</p>
+          </div>
+        </article>
+        <article class="post" role="listitem">
+          <div class="thumb" aria-hidden="true">
+            <img class="thumb-img" src="./src/imges/artigos/lgpd.jpeg" alt="LGPD">
+          </div>
+          <div class="body">
+            <h4>Checklist de adequação à LGPD para PMEs</h4>
+            <time datetime="2025-08-10">10 ago 2025</time>
+            <p class="muted">Passos práticos para iniciar a conformidade na sua empresa.</p>
+          </div>
+        </article>
+        <article class="post" role="listitem">
+          <div class="thumb" aria-hidden="true">
+            <img class="thumb-img" src="./src/imges/artigos/Tipos-de-contrato-1000x563.webp" alt="Tipos de Contratos">
+          </div>
+          <div class="body">
+            <h4>Como revisar contratos com segurança</h4>
+            <time datetime="2025-07-29">29 jul 2025</time>
+            <p class="muted">Pontos de atenção e boas práticas na revisão contratual.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato">
+    <div class="container">
+      <h3 class="section-title">Entre em Contato</h3>
+      <p class="muted">Preencha o formulário e retornaremos em breve. Para urgências, use o WhatsApp.</p>
+      <form id="formContato" novalidate>
+        <div class="row">
+          <div>
+            <label class="sr-only" for="nome">Nome</label>
+            <input id="nome" name="nome" placeholder="Seu nome" required>
+          </div>
+          <div>
+            <label class="sr-only" for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="Seu e-mail" required>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label class="sr-only" for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" inputmode="tel" placeholder="WhatsApp/Telefone">
+          </div>
+          <div>
+            <label class="sr-only" for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Selecione um assunto</option>
+              <option>Consulta</option>
+              <option>Trabalhista</option>
+              <option>Cível</option>
+              <option>Empresarial</option>
+              <option>Previdenciário</option>
+              <option>LGPD/Privacidade</option>
+            </select>
+          </div>
+        </div>
+        <label class="sr-only" for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Descreva brevemente sua necessidade" required></textarea>
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap">
+          <button class="btn" type="submit" aria-label="Enviar mensagem">Enviar Mensagem</button>
+          <a class="btn secondary" href="https://wa.me/5571999990000?text=Olá%2C%20gostaria%20de%20uma%20consulta" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </form>
+
+      <div style="margin-top:24px; display:grid; grid-template-columns:1.2fr 1fr; gap:18px">
+        <div class="card">
+          <h4 style="margin:0 0 8px">Endereço</h4>
+          <p class="muted">Rua Exemplo, 123 • Centro • Salvador/BA • CEP 40000-000</p>
+          <div class="muted">Seg–Sex: 9h–18h • contato@seudominio.com.br • (71) 99999-0000</div>
+        </div>
+        <div class="card" aria-label="Mapa (substitua pelo seu embed do Google Maps)">
+          <div style="aspect-ratio:16/9; background:linear-gradient(135deg,#12204a,#0b122c); display:grid; place-items:center; border-radius:14px; border:1px solid var(--stroke)">
+            <span class="muted">Mapa aqui (Google Maps Embed)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <h3 class="section-title">Perguntas Frequentes</h3>
+      <div class="faq">
+        <details>
+          <summary>Como funciona a primeira consulta?</summary>
+          <p class="muted">Fazemos um levantamento inicial do caso, avaliamos documentos e indicamos o melhor caminho jurídico.</p>
+        </details>
+        <details>
+          <summary>Atendem online?</summary>
+          <p class="muted">Sim. Utilizamos videochamadas e assinaturas eletrônicas quando possível.</p>
+        </details>
+        <details>
+          <summary>Qual o prazo de retorno?</summary>
+          <p class="muted">Em geral respondemos em até 24 horas úteis. Casos urgentes têm prioridade.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- LGPD / Privacidade -->
+  <section id="lgpd">
+    <div class="container">
+      <h3 class="section-title">Privacidade & LGPD</h3>
+      <p class="muted">Tratamos seus dados pessoais de acordo com a <strong>Lei Geral de Proteção de Dados (Lei 13.709/2018)</strong>. Coletamos apenas o necessário para o atendimento, armazenamos com segurança e não compartilhamos com terceiros sem sua autorização, salvo obrigação legal. Para solicitar acesso, correção ou exclusão dos seus dados, envie e‑mail para <a href="mailto:privacidade@seudominio.com.br">privacidade@seudominio.com.br</a>.</p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container" style="display:grid; grid-template-columns:2fr 1fr; gap:18px">
+      <div>
+        <strong>Adivocacia Civil</strong><br>
+        <span class="muted">OAB/UF 00.000 • CNPJ 00.000.000/0000-00</span>
+      </div>
+      <div style="text-align:right">
+        <a href="#inicio">Voltar ao topo</a><br>
+        <small>© <span id="year"></span> — Todos os direitos reservados.</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ações Flutuantes -->
+  <a class="float-whats" href="https://wa.me/5571999990000?text=Olá%2C%20gostaria%20de%20uma%20consulta" target="_blank" aria-label="Conversar no WhatsApp" rel="noopener">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M20.52 3.48A11.94 11.94 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.08 1.5 5.79L0 24l6.36-1.67A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.3-6.1-3.48-8.52ZM12 22a9.86 9.86 0 0 1-5.02-1.36l-.36-.21-3.77 1 1.01-3.67-.24-.38A9.86 9.86 0 0 1 2 12C2 6.49 6.49 2 12 2s10 4.49 10 10-4.49 10-10 10Zm5.38-6.62c-.3-.15-1.77-.87-2.04-.97-.27-.1-.46-.15-.65.15-.19.3-.75.97-.92 1.17-.17.2-.34.22-.63.07-.3-.15-1.25-.46-2.38-1.47a8.96 8.96 0 0 1-1.66-2.06c-.17-.3 0-.46.13-.61.13-.13.3-.34.45-.51.15-.17.2-.29.3-.49.1-.2.05-.37-.02-.52-.07-.15-.65-1.56-.89-2.13-.23-.56-.47-.49-.65-.49h-.56c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.41.25-.69.25-1.28.17-1.41-.08-.13-.27-.2-.56-.35Z" fill="#fff"/></svg>
+  </a>
+  <button class="backtop" id="backtop" aria-label="Voltar ao topo">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Modal de Agendamento -->
+  <dialog id="modalAgenda" aria-labelledby="agendaTitle" style="border:none; border-radius:20px; padding:0; max-width:560px; width:90%">
+    <form method="dialog" style="background:#0b122c; color:var(--text); border:1px solid var(--stroke); border-radius:20px; overflow:hidden">
+      <div style="display:flex; justify-content:space-between; align-items:center; padding:14px 16px; border-bottom:1px solid var(--stroke)">
+        <strong id="agendaTitle">Agendar Consulta</strong>
+        <button class="cta">Fechar</button>
+      </div>
+      <div style="padding:16px">
+        <div class="row">
+          <input id="ag-nome" placeholder="Seu nome" required>
+          <input id="ag-email" type="email" placeholder="Seu e-mail" required>
+        </div>
+        <div class="row">
+          <input id="ag-telefone" inputmode="tel" placeholder="WhatsApp/Telefone">
+          <select id="ag-area" required>
+            <option value="">Área de interesse</option>
+            <option>Trabalhista</option>
+            <option>Cível</option>
+            <option>Empresarial</option>
+            <option>Previdenciário</option>
+            <option>LGPD/Privacidade</option>
+          </select>
+        </div>
+        <input id="ag-data" type="date" required>
+        <textarea id="ag-msg" placeholder="Breve descrição do caso" required></textarea>
+        <div style="display:flex; gap:10px; margin-top:10px">
+          <button class="btn" id="agendarEnviar" type="submit">Enviar Solicitação</button>
+          <button class="btn secondary" value="cancel">Cancelar</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  
+
+
+  <script src="./src/script/script.js"></script>
+</body>
+</html>
